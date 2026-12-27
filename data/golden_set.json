@@ -1,0 +1,14 @@
+{
+  "items": [
+    {"id": "Q01", "question": "How can BNB reduce trading fees?", "doc_ids": ["bnb-fee-discount"]},
+    {"id": "Q02", "question": "What is the difference between spot and futures trading?", "doc_ids": ["spot-vs-futures"]},
+    {"id": "Q03", "question": "What is proof of reserves?", "doc_ids": ["proof-of-reserves"]},
+    {"id": "Q04", "question": "How does Binance P2P escrow work?", "doc_ids": ["p2p-trading"]},
+    {"id": "Q05", "question": "Why does Binance require KYC and AML checks?", "doc_ids": ["kyc-aml"]},
+    {"id": "Q06", "question": "What happens when the Binance API rate limit is exceeded?", "doc_ids": ["api-rate-limits"]},
+    {"id": "Q07", "question": "What chain does BNB Smart Chain use for gas?", "doc_ids": ["bsc-network"]},
+    {"id": "Q08", "question": "What is the difference between flexible and locked staking?", "doc_ids": ["earn-staking"]},
+    {"id": "Q09", "question": "What is the capital of Mongolia?", "doc_ids": [], "unanswerable": true},
+    {"id": "Q10", "question": "Who won the 1998 World Cup?", "doc_ids": [], "unanswerable": true}
+  ]
+}
